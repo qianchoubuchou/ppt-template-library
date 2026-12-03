@@ -214,6 +214,46 @@ window.TEMPLATES = [
     "downloads": 0
   },
   {
+    "slug": "heritage-red",
+    "title": "红金非遗文化项目路演",
+    "category": "非遗文化",
+    "tags": [
+      "红金",
+      "中国风",
+      "非遗",
+      "乡村振兴"
+    ],
+    "themeColor": "#96231f",
+    "description": "深红描金的非遗文化项目路演模板，含传承案例、荣誉墙、三产融合、成果数据与团队页，共 20 页。",
+    "pages": 20,
+    "cover": "templates/heritage-red/slides/s1.webp",
+    "slides": [
+      "templates/heritage-red/slides/s1.webp",
+      "templates/heritage-red/slides/s2.webp",
+      "templates/heritage-red/slides/s3.webp",
+      "templates/heritage-red/slides/s4.webp",
+      "templates/heritage-red/slides/s5.webp",
+      "templates/heritage-red/slides/s6.webp",
+      "templates/heritage-red/slides/s7.webp",
+      "templates/heritage-red/slides/s8.webp",
+      "templates/heritage-red/slides/s9.webp",
+      "templates/heritage-red/slides/s10.webp",
+      "templates/heritage-red/slides/s11.webp",
+      "templates/heritage-red/slides/s12.webp",
+      "templates/heritage-red/slides/s13.webp",
+      "templates/heritage-red/slides/s14.webp",
+      "templates/heritage-red/slides/s15.webp",
+      "templates/heritage-red/slides/s16.webp",
+      "templates/heritage-red/slides/s17.webp",
+      "templates/heritage-red/slides/s18.webp",
+      "templates/heritage-red/slides/s19.webp",
+      "templates/heritage-red/slides/s20.webp"
+    ],
+    "file": "templates/heritage-red/deck.pptx",
+    "createdAt": "2026-12-03",
+    "downloads": 0
+  },
+  {
     "slug": "medical-blue",
     "title": "蓝白医疗器械项目路演",
     "category": "创业路演",
@@ -253,6 +293,31 @@ window.TEMPLATES = [
     ],
     "file": "templates/medical-blue/deck.pptx",
     "createdAt": "2026-12-02",
+    "downloads": 0
+  },
+  {
+    "slug": "oriental-rhyme",
+    "title": "国风琵琶文化传承汇报",
+    "category": "非遗文化",
+    "tags": [
+      "中国风",
+      "米金",
+      "非遗",
+      "文化传承"
+    ],
+    "themeColor": "#8b5e3c",
+    "description": "米金国风的非遗文化传承模板，含创业初心、项目目标、政策导向与文化内涵页，共 6 页。",
+    "pages": 6,
+    "cover": "templates/oriental-rhyme/slides/s1.webp",
+    "slides": [
+      "templates/oriental-rhyme/slides/s1.webp",
+      "templates/oriental-rhyme/slides/s2.webp",
+      "templates/oriental-rhyme/slides/s3.webp",
+      "templates/oriental-rhyme/slides/s4.webp",
+      "templates/oriental-rhyme/slides/s5.webp"
+    ],
+    "file": "templates/oriental-rhyme/deck.pptx",
+    "createdAt": "2026-12-03",
     "downloads": 0
   },
   {
