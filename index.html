@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>模板库 · 我的 PPT 模板收藏</title>
+<meta name="description" content="个人 PPT 模板库：在线预览、标签筛选、一键下载。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="./">
+      <span class="brand-dot"></span>
+      <span>模板库</span>
+    </a>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 21 21"></path></svg>
+      <input id="q" type="search" placeholder="搜索模板、分类或标签…" autocomplete="off" aria-label="搜索模板">
+    </label>
+    <div class="count" id="count">—</div>
+  </div>
+</header>
+
+<section class="hero wrap">
+  <h1>我的 PPT 模板库</h1>
+  <p>收藏 · 预览 · 下载。新增模板只需把 <code>.pptx</code> 放进 <code>templates/</code>，再跑一次 <code>node generate.mjs</code>。</p>
+</section>
+
+<main class="wrap">
+  <div class="filters">
+    <div class="chips" id="cats"></div>
+    <div class="colors" id="colors"></div>
+  </div>
+
+  <div class="chips tags" id="tags"></div>
+
+  <div class="toolbar">
+    <span id="result-info"></span>
+    <label class="sort">排序
+      <select id="sort">
+        <option value="new">最新添加</option>
+        <option value="hot">下载最多</option>
+        <option value="pages">页数最多</option>
+        <option value="title">标题 A→Z</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden>
+    <p>没有匹配的模板</p>
+    <button type="button" class="link" id="reset">清空筛选</button>
+  </div>
+</main>
+
+<footer class="wrap foot">
+  <span>模板库 · 静态站</span>
+  <span id="foot-count"></span>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-label="模板预览">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+
+    <div class="stage">
+      <img id="stage-img" alt="">
+      <button class="nav prev" type="button" id="prev" aria-label="上一页">‹</button>
+      <button class="nav next" type="button" id="next" aria-label="下一页">›</button>
+      <span class="counter" id="counter"></span>
+    </div>
+
+    <aside class="info">
+      <h2 id="m-title"></h2>
+      <div class="m-meta" id="m-meta"></div>
+      <p class="m-desc" id="m-desc"></p>
+      <div class="m-tags" id="m-tags"></div>
+      <div class="m-actions">
+        <a class="btn primary" id="m-download" download>下载 .pptx</a>
+        <button class="btn ghost" type="button" id="m-copy">复制链接</button>
+      </div>
+      <div class="thumbs" id="thumbs"></div>
+      <div class="related" id="related"></div>
+    </aside>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="templates.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

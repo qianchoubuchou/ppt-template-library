@@ -1,0 +1,16 @@
+# 临时文件
+node_modules/
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Office 锁文件
+~$*.pptx
+~$*.docx
+
+# 调试产物
+_sheet_*.png
+shot-*.png
+
+# 生成脚本的临时输出
+*.log
