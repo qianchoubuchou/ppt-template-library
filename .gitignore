@@ -14,3 +14,8 @@ shot-*.png
 
 # 生成脚本的临时输出
 *.log
+
+# WPS temporary files
+*.tmp
+.wpp_backup/
+*.wppsnapshot*
