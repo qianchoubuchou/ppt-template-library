@@ -190,6 +190,39 @@
     "downloads": 0
   },
   {
+    "slug": "class-election",
+    "title": "红金学委竞选演讲",
+    "category": "竞选演讲",
+    "tags": [
+      "红色",
+      "中国风",
+      "竞选",
+      "学生工作"
+    ],
+    "themeColor": "#b31f1f",
+    "description": "红色中国风的班委竞选演讲模板，含个人介绍、竞选优势、个人承诺、未来工作规划与拉票页，共 13 页。",
+    "pages": 13,
+    "cover": "templates/class-election/slides/s1.webp",
+    "slides": [
+      "templates/class-election/slides/s1.webp",
+      "templates/class-election/slides/s2.webp",
+      "templates/class-election/slides/s3.webp",
+      "templates/class-election/slides/s4.webp",
+      "templates/class-election/slides/s5.webp",
+      "templates/class-election/slides/s6.webp",
+      "templates/class-election/slides/s7.webp",
+      "templates/class-election/slides/s8.webp",
+      "templates/class-election/slides/s9.webp",
+      "templates/class-election/slides/s10.webp",
+      "templates/class-election/slides/s11.webp",
+      "templates/class-election/slides/s12.webp",
+      "templates/class-election/slides/s13.webp"
+    ],
+    "file": "templates/class-election/deck.pptx",
+    "createdAt": "2026-12-08",
+    "downloads": 0
+  },
+  {
     "slug": "cold-chain",
     "title": "科技蓝冷链哨兵项目答辩",
     "category": "学术答辩",
